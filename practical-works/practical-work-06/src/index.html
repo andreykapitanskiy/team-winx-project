@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hobby Quiz</title>
+    <link rel="stylesheet" href="styles/reset.css" />
+    <link rel="stylesheet" href="styles/main.css" />
+    <link rel="stylesheet" href="styles/welcome.css" />
+    <link rel="stylesheet" href="styles/questions.css" />
+    <link rel="stylesheet" href="styles/results.css" />
+  </head>
+  <body>
+    <div class="main__container">
+      <header class="header">
+        <a class="logo" href="index.html">HobbyQuiz</a>
+      </header>
+      <main class="main">
+        <section class="welcome">
+          <div class="container welcome__container">
+            <h1 class="welcome__title">
+              Пройдите опрос и узнайте, какое хобби подойдёт вам больше всего
+            </h1>
+            <h6 class="welcome__subtitle">
+              Ответьте на несколько простых вопросов
+            </h6>
+            <button class="welcome__btn button">Пройти опрос</button>
+          </div>
+        </section>
+        <section class="questions off">
+          <div class="container">
+            <h2 id="question-title">Вопрос 1</h2>
+
+            <div class="answers">
+              <label class="answer">
+                <input type="radio" name="answer" value="0" />
+                <span class="answer__text">Ответ 1</span>
+              </label>
+              <label class="answer">
+                <input type="radio" name="answer" value="1" />
+                <span class="answer__text">Ответ 2</span>
+              </label>
+              <label class="answer">
+                <input type="radio" name="answer" value="2" />
+                <span class="answer__text">Ответ 3</span>
+              </label>
+              <label class="answer">
+                <input type="radio" name="answer" value="3" />
+                <span class="answer__text">Ответ 4</span>
+              </label>
+            </div>
+
+            <div class="actions">
+              <button type="button" class="button btn-next">
+                Следующий вопрос
+              </button>
+              <button type="button" class="button btn-finish off">
+                Завершить тест
+              </button>
+            </div>
+          </div>
+        </section>
+        <section class="results off">
+          <div class="container">
+            <h2 class="results__title">Ваши результаты!</h2>
+            <h3 class="subtitle">Вот 3 хобби, которые вам подойдут:</h3>
+            <ul class="results__cards">
+              <li class="results__card">
+                <p class="results__desc">Хобби 1</p>
+              </li>
+              <li class="results__card">
+                <p class="results__desc">Хобби 2</p>
+              </li>
+              <li class="results__card">
+                <p class="results__desc">Хобби 3</p>
+              </li>
+            </ul>
+            <button class="button restart">↻ Пройти тест заново</button>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
