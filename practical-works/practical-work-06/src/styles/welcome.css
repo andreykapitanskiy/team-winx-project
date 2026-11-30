@@ -1,0 +1,24 @@
+.welcome__container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 150px;
+}
+
+.welcome__title {
+  font-size: 46px;
+  color: #5b168e;
+  max-width: 600px;
+  text-align: center;
+}
+
+.welcome__subtitle {
+  font-size: 22px;
+  color: #7b43a4;
+  margin-top: 25px;
+}
+
+.welcome__btn {
+  width: 380px;
+  margin-top: 55px;
+}
